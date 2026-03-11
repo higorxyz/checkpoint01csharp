@@ -5,8 +5,11 @@
 ### Integrantes
 
 | HIGOR BATISTA    - RM: 558907  |
+
 | ERIC YUJI ITO    - RM: 554869  |
+
 | KAUE PIRES       - RM: 554403  |
+
 | RICARDO DI TILIA - RM: 555155  |
 
 ---
@@ -81,14 +84,3 @@ Digite a opção desejada:
 ### Teste 4 - Divisão
 
 ![Divisão](assets/divisao.png)
-
----
-
-## Critérios de Avaliação
-
-| Critério | Pontos |
-|---|---|
-| Uso correto dos operadores de fluxo `if/else` ou `switch/case` | 4 pts |
-| Uso correto de tipos de dados das variáveis | 4 pts |
-| Boas práticas: Nomes das variáveis (PascalCase) | 2 pts |
-| **Total** | **10 pts** |
